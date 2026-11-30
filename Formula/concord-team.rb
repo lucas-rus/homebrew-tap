@@ -1,8 +1,8 @@
 class ConcordTeam < Formula
   desc "See what your teammates' AIs are changing, while they change it"
   homepage "https://github.com/lucas-rus/concord/blob/teams/team/README.md"
-  url "https://github.com/lucas-rus/concord/releases/download/team-v0.5.0/concord-team-0.5.0.tar.gz"
-  sha256 "50371ad3a34e24bd35052a2a025b6723732ad32ea87d379272400fbc6c995af9"
+  url "https://github.com/lucas-rus/concord/releases/download/team-v0.6.0/concord-team-0.6.0.tar.gz"
+  sha256 "29935d6e1972a087e3e044d01b877c120c3a4566e5f55612890ef1bd2d18619f"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "lucas-rus/tap/concordmcp"
