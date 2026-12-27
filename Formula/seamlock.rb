@@ -1,28 +1,28 @@
 class Seamlock < Formula
   desc "Contract-level coherence and smart merging for parallel AI coding agents"
   homepage "https://github.com/lucas-rus/seamlock"
-  version "0.4.54"
+  version "0.4.55"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/lucas-rus/seamlock/releases/download/v#{version}/seamlock-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "b5e38ec7f9816510db6b2c4f2fb0fb8dd939a84de6b6cee825b1b6d0fa706425"
+      sha256 "67eaa5256cbf1b879da1ff6d502439d6ec8f81da874ca8e1a599e8426cd4cd03"
     end
     on_intel do
       url "https://github.com/lucas-rus/seamlock/releases/download/v#{version}/seamlock-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "da3c32f8e9f4f9dcad9a2e3693ebb01b33f6c832d5ec773b3c02225d6cece517"
+      sha256 "144bf118a0f3efcfaa0c9ca254fee3744209e5f12464bfcd218eb84e97d79452"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/lucas-rus/seamlock/releases/download/v#{version}/seamlock-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1b570991afdb254e8ae7ded8d2b073b7e735b8f3619ae939b63e1df50c36bcef"
+      sha256 "593cc4896f083a22992cc3090c1cb98de5209b379027ef45ff6a0516babbc14c"
     end
     on_intel do
       url "https://github.com/lucas-rus/seamlock/releases/download/v#{version}/seamlock-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6943453cc65ead5adc2de1ac1a79ab18665d31cc1249ea3b240413acc08966e2"
+      sha256 "697dc640d32977d577f2847f218e468bab94e1f3a42f0de5e00d306c6435b51c"
     end
   end
 
